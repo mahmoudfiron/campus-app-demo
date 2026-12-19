@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4b344d">
+  <title>Campus App Demo — Sample Only</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" aria-label="Fictional campus app demonstration">
+    <section class="screen screen-home is-active" id="homeScreen" aria-label="Home screen">
+      <button class="screen-button" type="button" aria-label="Open student card">
+        <img src="assets/home.png" alt="Fictional campus app demo home screen">
+      </button>
+    </section>
+
+    <section class="screen screen-card" id="cardScreen" aria-label="Fictional sample card — not a valid ID">
+      <div class="screen-button">
+        <img src="assets/student-card.jpeg" alt="Sample card, not a valid ID; decorative non-scannable pattern">
+      </div>
+      <button class="back-button" type="button" aria-label="Return to home"></button>
+      <div class="live-panel" aria-live="off">
+        <div class="live-time" id="israelTime"></div>
+        <div class="live-date" id="israelDate"></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
